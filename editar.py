@@ -1,3 +1,7 @@
+import pesquisa
+import novocontato
+import agenda
+
 #Editando um contato:
 def editar():
     p = pesquisa(p_nome())
